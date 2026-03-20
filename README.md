@@ -4,16 +4,25 @@ Syntax highlighting for **MicroPy** (`.mpy`) files — a Python subset mini-lang
 
 ---
 
+## group members
+
+John Otieno Okello  SCS3/2286/2023
+Marxeem Nyambura    SCS3/2607/2022
+Taha Karimjee   SCS3/146721/2023
+Collins Upendo  P15/136859/2019
+
+---
+
 ## Features
 
-- ✅ Keyword highlighting — `if`, `else`, `while`, `print`, `input`, `int`, `str`, `float`
-- ✅ String highlighting — both `"double"` and `'single'` quoted strings
-- ✅ F-string highlighting — including `{variable}` expressions inside f-strings
-- ✅ Number highlighting — integers and floats
-- ✅ Boolean highlighting — `True` and `False`
-- ✅ Operator highlighting — arithmetic, comparison and logical operators
-- ✅ Comment highlighting — everything after `#`
-- ✅ Auto-closing brackets and quotes
+-  Keyword highlighting — `if`, `else`, `while`, `print`, `input`, `int`, `str`, `float`
+-  String highlighting — both `"double"` and `'single'` quoted strings
+-  F-string highlighting — including `{variable}` expressions inside f-strings
+-  Number highlighting — integers and floats
+-  Boolean highlighting — `True` and `False`
+-  Operator highlighting — arithmetic, comparison and logical operators
+-  Comment highlighting — everything after `#`
+-  Auto-closing brackets and quotes
 
 ---
 
@@ -60,7 +69,7 @@ MicroPy is a simplified subset of Python created for teaching compiler construct
 
 ## Author
 
-**John Otieno Okello**
+**SCS3305 GROUP 3**
 
 ---
 
