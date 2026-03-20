@@ -1,0 +1,111 @@
+{
+    "name": "MicroPy",
+    "scopeName": "source.mpy",
+    "fileTypes": ["mpy"],
+    "patterns": [
+        { "include": "#comments" },
+        { "include": "#fstrings" },
+        { "include": "#strings_double" },
+        { "include": "#strings_single" },
+        { "include": "#keywords" },
+        { "include": "#booleans" },
+        { "include": "#logical_operators" },
+        { "include": "#numbers" },
+        { "include": "#comparison_operators" },
+        { "include": "#assignment_operator" },
+        { "include": "#arithmetic_operators" },
+        { "include": "#delimiters" },
+        { "include": "#identifiers" }
+    ],
+
+    "repository": {
+
+        "comments": {
+        "comment": "Line comments starting with #",
+        "match": "#.*$",
+        "name": "comment.line.number-sign.mpy"
+        },
+
+        "keywords": {
+        "comment": "Reserved words — same as KEYWORDS set in token.py",
+        "match": "\\b(if|else|while|print|input|int|str|float)\\b",
+        "name": "keyword.control.mpy"
+        },
+
+        "booleans": {
+        "comment": "Boolean literals — same as BOOLEANS set in token.py",
+        "match": "\\b(True|False)\\b",
+        "name": "constant.language.boolean.mpy"
+        },
+
+        "logical_operators": {
+        "comment": "Logical operators — same as LOGICAL_OPS set in token.py",
+        "match": "\\b(and|or)\\b",
+        "name": "keyword.operator.logical.mpy"
+        },
+
+        "numbers": {
+        "comment": "Integer and float literals — same as NUMBER regex in spec",
+        "match": "\\b[0-9]+(\\.[0-9]+)?\\b",
+        "name": "constant.numeric.mpy"
+        },
+
+        "fstrings": {
+        "comment": "f-strings like f\"hello {name}\" — variables inside {} highlighted",
+        "begin": "f\"",
+        "end": "\"",
+        "name": "string.quoted.double.mpy",
+        "patterns": [
+            {
+            "match": "\\{[^}]*\\}",
+            "name": "variable.other.mpy"
+            }
+        ]
+        },
+
+        "strings_double": {
+        "comment": "Double quoted strings — same as STRING regex in spec",
+        "begin": "\"",
+        "end": "\"",
+        "name": "string.quoted.double.mpy"
+        },
+
+        "strings_single": {
+        "comment": "Single quoted strings",
+        "begin": "'",
+        "end": "'",
+        "name": "string.quoted.single.mpy"
+        },
+
+        "comparison_operators": {
+        "comment": "Comparison operators — same as COMPARE_OP in spec",
+        "match": "(==|!=|<=|>=|<|>)",
+        "name": "keyword.operator.comparison.mpy"
+        },
+
+        "assignment_operator": {
+        "comment": "Assignment operator =",
+        "match": "(?<![=!<>])=(?!=)",
+        "name": "keyword.operator.assignment.mpy"
+        },
+
+        "arithmetic_operators": {
+        "comment": "Arithmetic operators — same as OPERATOR in spec",
+        "match": "[+\\-*/]",
+        "name": "keyword.operator.arithmetic.mpy"
+        },
+
+        "delimiters": {
+        "comment": "Delimiters — same as DELIMITER in spec",
+        "match": "[():\\[\\],]",
+        "name": "punctuation.delimiter.mpy"
+        },
+
+        "identifiers": {
+        "comment": "Variable names — same as IDENTIFIER regex in spec",
+        "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b",
+        "name": "variable.other.mpy"
+    }
+
+    }
+}

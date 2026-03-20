@@ -1,0 +1,52 @@
+{
+    "name": "micropy-syntax",
+    "displayName": "MicroPy Syntax Highlighter",
+    "description": "Syntax highlighting for MicroPy (.mpy) files — a Python subset mini-language.",
+    "version": "1.0.0",
+    "publisher": "john-otieno-okello",
+    "author": {
+        "name": "John Otieno Okello"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/john-otieno-okello/micropy-syntax"
+    },
+    "bugs": {
+        "url": "https://github.com/john-otieno-okello/micropy-syntax/issues"
+    },
+    "keywords": [
+        "micropy",
+        "mpy",
+        "syntax highlighting",
+        "python subset",
+        "mini language"
+    ],
+    "galleryBanner": {
+        "color": "#2b5b84",
+        "theme": "dark"
+    },
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+        "languages": [
+        {
+            "id": "micropy",
+            "aliases": ["MicroPy", "mpy"],
+            "extensions": [".mpy"],
+            "configuration": "./language-configuration.json"
+        }
+        ],
+        "grammars": [
+        {
+            "language": "micropy",
+            "scopeName": "source.mpy",
+            "path": "./syntaxes/mpy.tmLanguage.json"
+        }
+        ]
+    }
+    }
